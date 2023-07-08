@@ -10,6 +10,6 @@ Existe um planeta com lendas de diversos monstros os quais são capazes de melho
 
 Você joga como **insira nome aqui**, um caçador ambicioso que ousou se aventurar neste local. Infelizmente, sua nave quebrou ao aterrissar na composição inesperadamente danosa dessa atmosfera. Por causa disso, sua única opção é sobreviver sempre usando o traje - e lutando contra o que estiver nesse lugar.
 
-Agora não há volta, só resta descobrir o quanto das histórias eram verdade, e o quanto eram mitos... será que você conseguirá sobreviver até seu resgate chegar? O quanto desse mundo realmente é natural daqui? Com mais perguntas do que respostas, não há tempo para ficar parado.
+Agora não há volta. só resta descobrir o quanto das histórias eram verdade, e o quanto eram mitos... será que você conseguirá sobreviver até seu resgate chegar? O quanto desse mundo realmente é natural daqui? Com mais perguntas do que respostas, não há tempo para ficar parado.
 
 ## Motivo da criação
