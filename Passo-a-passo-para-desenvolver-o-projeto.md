@@ -4,9 +4,13 @@ Windows:
 
 Para criar o ambiente de desenvolvimento primeiro acesse o [site da _Unity_](https://unity.com/pt/download). Clique em "_**Baixar para Windows**_"
 
+![Baixar para Windows](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Baixar_para_Windows.JPG)
+
+
 Em seguida será instalado o Setup do _Unity Hub_, execute-o assim que concluir o download. Siga os passos do Setup para instalar o _Unity Hub_.
 
-Ao abrir o UnityHub, instale a versão da _Unity_: 2_022.3.0f1_. Caso tenha dificuldade para criar a conta e conseguir a licensa veja o [vídeo](https://www.youtube.com/watch?v=weKsU91lKto).
+Ao abrir o _UnityHub_, entre com a sua conta ou crie uma caso não tenha, depois de entrar será requisitado que você adquira a sua licença pessoal, basta seguir o passo a passo da _Unity_.
+Depois, instale a versão da _Unity_: _2022.3.0f1_ ou superior.
 
 Após instalar escolha um local para clonar o repositório e utilize:
 
