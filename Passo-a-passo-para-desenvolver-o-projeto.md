@@ -14,7 +14,7 @@ Depois, instale a versão da _Unity_: _2022.3.0f1_ ou superior.
 
 Após instalar escolha um local para clonar o repositório e utilize:
 
-`git clone git@github.com:Antonio-Secchin/Risk-of-Survivors.git`
+    git clone git@github.com:Antonio-Secchin/Risk-of-Survivors.git
 
 Depois, com o_ Unity Hub_ aberto, clique em Open e selecione a pasta do projeto.
 
