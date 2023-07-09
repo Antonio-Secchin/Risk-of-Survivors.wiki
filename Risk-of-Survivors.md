@@ -4,7 +4,7 @@
 
 Esta wiki foi desenvolvida para apresentar melhor esse jogo desenvolvido para a matéria de Projeto Integrado do curso de Ciências da Computação da Ufes. Nela apresentaremos:
 * Sobre o jogo
-* Conhecimentos básicos sobre códigos da Unity
+* Conhecimentos básicos a Unity
 * Como instalar?
 * Passo a passo para desenvolver o projeto
 * Quem somos?
