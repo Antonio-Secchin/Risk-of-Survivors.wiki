@@ -35,3 +35,23 @@ Na imagem acima, observa-se três botões, o mais importante para nós no moment
 Para sair desse modo é só pressionar o botão novamente.
 
 ## O Código
+
+Nesta seção iremos explicar conhecimentos básicos para o entendimento dos códigos do jogo. Abordando assuntos como: Funções principais; Atributos importantes e classes
+
+### Funções principais
+
+    Start()
+
+Esta função é chamada antes da atualização do primeiro frame, utilizamos no nosso código normalmente para inicializar alguns parâmetros como o RigidBody.
+
+    Update()
+
+Esta função é chamada uma vez por frame, utilizamos ela frequentemente para fazer operações que precisam ser executadas frequentemente.
+
+    LateUpdate()
+
+Esta função é chamada logo após a Update acabar, então ela se torna excelente para operações como o controle da câmera do personagem, já que a posição dele é atualizada na função anterior. Esta também é invocada uma vez por frame.
+
+    FixedUpdate()
+
+A FixedUpdate normalmente é chamada mais frequentemente do que a Update, podendo ser chamada várias vezes por frame. Um diferencial dela é que ela é invocada em um intervalo fixo de tempo.
