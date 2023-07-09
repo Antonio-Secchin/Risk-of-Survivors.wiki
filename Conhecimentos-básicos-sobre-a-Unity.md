@@ -1,6 +1,6 @@
 ## A interface
 
-A interface da _Unity_ é um confusa na primeira vez que você a observa, portanto tentaremos clarificar ela nessa seção. Porém, para conhecimentos mais aprofundados sobre, recomendamos o [_Unity Learn_](https://learn.unity.com)
+A interface da _Unity_ é um pouco confusa na primeira vez que você a observa, portanto tentaremos clarificar ela nessa seção. Porém, para conhecimentos mais aprofundados sobre, recomendamos o [_Unity Learn_](https://learn.unity.com)
 
 ### A interface geral
 
