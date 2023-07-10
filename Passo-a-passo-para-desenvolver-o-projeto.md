@@ -4,7 +4,7 @@ Windows:
 
 Para criar o ambiente de desenvolvimento primeiro acesse o [site da _Unity_](https://unity.com/pt/download). Clique em "_**Baixar para Windows**_"
 
-![Baixar para Windows](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Baixar_para_Windows.JPG)
+![Baixar para Windows](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main/Imagens/Baixar_para_Windows.JPG)
 
 
 Em seguida será instalado o Setup do _Unity Hub_, execute-o assim que concluir o download. Siga os passos do Setup para instalar o _Unity Hub_.
