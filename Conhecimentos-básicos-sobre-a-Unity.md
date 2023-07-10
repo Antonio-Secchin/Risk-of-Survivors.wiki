@@ -55,3 +55,17 @@ Esta função é chamada logo após a Update acabar, então ela se torna excelen
     FixedUpdate()
 
 A FixedUpdate normalmente é chamada mais frequentemente do que a Update, podendo ser chamada várias vezes por frame. Um diferencial dela é que ela é invocada em um intervalo fixo de tempo.
+
+
+### Classes
+
+    Animator
+
+
+    LayerMask
+
+A LayerMask normalmente é utilizada no nosso código como referência ao chão do nosso cenário, portanto é essencial em funções como IsGrounded para verificar se o objeto está no ar ou não.
+
+    Rigidbody2D
+
+O Rigidbody2D é o corpo rígido do objeto ao qual essa variável está atribuída, podemos usar ele para várias coisas, como por exemplo adicionar velocidade a ele para fazê-lo mover.
