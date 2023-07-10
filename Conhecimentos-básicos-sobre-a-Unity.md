@@ -4,32 +4,32 @@ A interface da _Unity_ é um pouco confusa na primeira vez que você a observa, 
 
 ### A interface geral
 
-![Interface da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Unity_Geral.png)
+![Interface da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main//Imagens/Unity_Geral.png)
 
 A imagem acima mostra um geral da interface da Unity. Como pode-se observar há opções padrões de aplicativo, como o "file", que possuí opções para salvar o arquivo, e o "edit". A "scene" é a tela que demonstra o cenário, ela possuí opções de mover, mudar de tamanho objetos, também pode mudar o tipo de visão de 2D para 3D, não recomendamos que faça isso, pois o jogo foi desenvolvido em 2D. Agora, explicaremos mais sobre outros elementos da tela.
 
 ### Área do projeto
 
-![Área do Projeto](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Unity_Project.png)
+![Área do Projeto](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main//Imagens/Unity_Project.png)
 
 Nesta área é onde se encontra todas as pastas do projeto e todos os arquivos, sendo a melhor maneira de se navegar entre eles. Destaca-se uma pasta em especial na imagem acima, a pasta "_Scripts_", na qual se encontra os códigos do jogo, escritos em C#
 
 ### Hierarchy
 
-![Hierarquia da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Unity_Hier.png)
+![Hierarquia da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main/Imagens/Unity_Hier.png)
 
 A hierarchy é onde nosso cenário e os objetos que ele possuí se encontram. Portanto, é possível visualizar todos os elementos que foram utilizados para produzir um cenário específico e também pode utilizar dessa aba para navegar nele.
 
 ### Inspector
 
-![Inspetor da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Unity_Inspec.png)
+![Inspetor da Unity](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main/Imagens/Unity_Inspec.png)
 
 O inspector é uma interface vital para o desenvolvimento do jogo. É nele que podemos observar e ajustar diversas características dos nossos itens da hierarchy, como por exemplo, as coordenadas de um objeto no cenário, o valor da velocidade de um personagem, que componentes o objeto possuí (corpo rígido, detector de colisões, entre outros). E além de observar, podemos adicionar esses componentes caso seja necessário.
 
 
 ### Botão de Play
 
-![Botão de jogar](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/Unity_Play.png)
+![Botão de jogar](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main/Imagens/Unity_Play.png)
 
 Na imagem acima, observa-se três botões, o mais importante para nós no momento é o primeiro, este botão simula seu cenário para que você possa ter a experiência de como está a gameplay dele. Permitindo analisar o movimento do personagem, a velocidade dos inimigos, as interações com o mapa, entre diversas outros aspectos.    
 Para sair desse modo é só pressionar o botão novamente.
