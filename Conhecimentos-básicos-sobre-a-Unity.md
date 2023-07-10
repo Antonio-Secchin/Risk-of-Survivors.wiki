@@ -70,3 +70,11 @@ A LayerMask normalmente é utilizada no nosso código como referência ao chão 
     Rigidbody2D
 
 O Rigidbody2D é o corpo rígido do objeto ao qual essa variável está atribuída, podemos usar ele para várias coisas, como por exemplo adicionar velocidade a ele para fazê-lo mover.
+
+    Transform
+
+Transform é uma classe na qual fica armazenada os atributos de posição, rotação e escala de um objeto, e possuí funções para interagir com eles.
+
+    Vector2
+
+Como o nome indica é uma classe que representa um vetor de duas dimensões, com operações relacionadas a ele.
