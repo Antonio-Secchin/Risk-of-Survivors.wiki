@@ -36,7 +36,7 @@ Para sair desse modo é só pressionar o botão novamente.
 
 ## O Código
 
-Nesta seção iremos explicar conhecimentos básicos para o entendimento dos códigos do jogo. Abordando assuntos como: Funções principais; Atributos importantes e classes
+Nesta seção iremos explicar conhecimentos básicos para o entendimento dos códigos do jogo. Abordando assuntos como: Funções e classes principais
 
 ### Funções principais
 
@@ -61,6 +61,7 @@ A FixedUpdate normalmente é chamada mais frequentemente do que a Update, podend
 
     Animator
 
+O animator é a classe que controla as animações dos personagens, então utilizamos ele normalmente para fazer a transição entre elas.
 
     LayerMask
 
