@@ -2,7 +2,7 @@
 
 ### Bem-vindo a wiki de _Risk of Survivors_
 
-![Imagem do jogo](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/ReadMeChanges/Imagens/RiskOfSurv_Capa.JPG)
+![Imagem do jogo](https://github.com/Antonio-Secchin/Risk-of-Survivors/blob/main/Imagens/RiskOfSurv_Capa.JPG)
 
 Esta wiki foi desenvolvida para apresentar melhor esse jogo desenvolvido para a matéria de Projeto Integrado do curso de Ciências da Computação da Ufes. Nela apresentaremos:
 * [Sobre o jogo](https://github.com/Antonio-Secchin/Risk-of-Survivors/wiki/Sobre-o-Jogo)
