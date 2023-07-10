@@ -36,7 +36,8 @@ Para sair desse modo é só pressionar o botão novamente.
 
 ## O Código
 
-Nesta seção iremos explicar conhecimentos básicos para o entendimento dos códigos do jogo. Abordando assuntos como: Funções e classes principais
+Nesta seção iremos explicar conhecimentos básicos para o entendimento dos códigos do jogo. Abordando assuntos como: Funções e classes principais.    
+Para mais informações, recomendamos acessar o [manual da _Unity_](https://docs.unity3d.com/Manual/)
 
 ### Funções principais
 
